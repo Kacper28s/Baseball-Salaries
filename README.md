@@ -27,5 +27,5 @@ The analysis is conducted within a Jupyter Notebook (`analysis.ipynb`) and cover
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/YourUsername/your-repository-name.git](https://github.com/YourUsername/your-repository-name.git)
-   cd your-repository-name
+   git clone https://github.com/Kacper28s/Baseball-Salaries.git
+   cd Baseball-Salaries
